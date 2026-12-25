@@ -2,6 +2,8 @@
 
 Banking helpdesk ticket SPA (vanilla HTML, CSS and JavaScript) backed by a serverless REST API on AWS.
 
+This is repo for internal use only.
+
 ```
 Browser SPA (js/api.js, fetch)
   -> API Gateway HTTP API (v2), CORS, throttling
