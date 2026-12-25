@@ -1,0 +1,13 @@
+{
+  "name": "ticket-fe",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Banking helpdesk ticket SPA (vanilla HTML, CSS, JavaScript) backed by a REST API",
+  "type": "module",
+  "scripts": {
+    "test": "node --test"
+  },
+  "devDependencies": {
+    "fast-check": "^5.0.1"
+  }
+}

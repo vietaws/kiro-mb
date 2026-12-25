@@ -1,0 +1,379 @@
+{
+  "pbtResults": {
+    "2.3 Write property test `tests/backend/properties/validation-parity.property.test.js` for Property 3: Validation parity with the front end (`validationInputArb`, `numRuns >= 100`)": {
+      "status": "passed",
+      "lastRunTimestamp": 1797932215861
+    },
+    "3.3 Write property test `tests/backend/properties/next-token.property.test.js` for Property 1: Next_Token round trip (`gsi1skArb`, `numRuns >= 100`)": {
+      "status": "passed",
+      "lastRunTimestamp": 1797932217135
+    }
+  },
+  "executionHistory": {
+    "1. Scaffold `infra/lambdas/tickets/` with `constants.mjs` (copy of `js/constants.js`) and `errors.mjs` (`HttpError`), add `fast-check` (5.x) as a devDependency in `package.json`, and write `tests/backend/fake-ddb.js` (Get/Put/Delete/Query fake with a configurable per-response page cap that returns `LastEvaluatedKey`; throws on `ScanCommand` and unknown commands)": [
+      {
+        "executionId": "790c1d30-015a-4825-a25f-11ba9c794859",
+        "chatSessionId": "sess_e916c8e9-558d-4562-a657-99a9dcb8ebcb",
+        "timestamp": 1797931848045
+      },
+      {
+        "executionId": "790c1d30-015a-4825-a25f-11ba9c794859",
+        "chatSessionId": "sess_e916c8e9-558d-4562-a657-99a9dcb8ebcb",
+        "timestamp": 1797931859207
+      },
+      {
+        "executionId": "790c1d30-015a-4825-a25f-11ba9c794859",
+        "chatSessionId": "sess_e916c8e9-558d-4562-a657-99a9dcb8ebcb",
+        "timestamp": 1797931919548
+      }
+    ],
+    "2.1 Write `tests/backend/ulid.test.js` and `tests/backend/validation.test.js` first (length/alphabet/ordering/uniqueness; enums, User_List, `<Label> is not a valid value.` messages, blank `category`/`creator` keep \"is required\", `status`/`sla` `null` and `''` rejected)": [
+      {
+        "executionId": "790c1d30-015a-4825-a25f-11ba9c794859",
+        "chatSessionId": "sess_e916c8e9-558d-4562-a657-99a9dcb8ebcb",
+        "timestamp": 1797931848048
+      },
+      {
+        "executionId": "790c1d30-015a-4825-a25f-11ba9c794859",
+        "chatSessionId": "sess_e916c8e9-558d-4562-a657-99a9dcb8ebcb",
+        "timestamp": 1797931926945
+      },
+      {
+        "executionId": "790c1d30-015a-4825-a25f-11ba9c794859",
+        "chatSessionId": "sess_e916c8e9-558d-4562-a657-99a9dcb8ebcb",
+        "timestamp": 1797932132368
+      }
+    ],
+    "2.2 Implement `ulid.mjs` (`node:crypto`, Crockford base32) and `validation.mjs`": [
+      {
+        "executionId": "790c1d30-015a-4825-a25f-11ba9c794859",
+        "chatSessionId": "sess_e916c8e9-558d-4562-a657-99a9dcb8ebcb",
+        "timestamp": 1797931848050
+      },
+      {
+        "executionId": "790c1d30-015a-4825-a25f-11ba9c794859",
+        "chatSessionId": "sess_e916c8e9-558d-4562-a657-99a9dcb8ebcb",
+        "timestamp": 1797932138262
+      },
+      {
+        "executionId": "790c1d30-015a-4825-a25f-11ba9c794859",
+        "chatSessionId": "sess_e916c8e9-558d-4562-a657-99a9dcb8ebcb",
+        "timestamp": 1797932187370
+      }
+    ],
+    "2.3 Write property test `tests/backend/properties/validation-parity.property.test.js` for Property 3: Validation parity with the front end (`validationInputArb`, `numRuns >= 100`)": [
+      {
+        "executionId": "790c1d30-015a-4825-a25f-11ba9c794859",
+        "chatSessionId": "sess_e916c8e9-558d-4562-a657-99a9dcb8ebcb",
+        "timestamp": 1797931848053
+      },
+      {
+        "executionId": "790c1d30-015a-4825-a25f-11ba9c794859",
+        "chatSessionId": "sess_e916c8e9-558d-4562-a657-99a9dcb8ebcb",
+        "timestamp": 1797932194581
+      },
+      {
+        "executionId": "790c1d30-015a-4825-a25f-11ba9c794859",
+        "chatSessionId": "sess_e916c8e9-558d-4562-a657-99a9dcb8ebcb",
+        "timestamp": 1797932414416
+      }
+    ],
+    "3.1 Write `tests/backend/repository.test.js` first (key mapping, key attributes and `version` stripped, `put` writes `version: 1`, `replace` writes `version + 1`, stale `version` → 409, 20/20/5 and 40 → 2 pages as anchors, tampered or wrong-version token 400, conditional put/replace/delete → 404/409)": [
+      {
+        "executionId": "790c1d30-015a-4825-a25f-11ba9c794859",
+        "chatSessionId": "sess_e916c8e9-558d-4562-a657-99a9dcb8ebcb",
+        "timestamp": 1797931848057
+      },
+      {
+        "executionId": "790c1d30-015a-4825-a25f-11ba9c794859",
+        "chatSessionId": "sess_e916c8e9-558d-4562-a657-99a9dcb8ebcb",
+        "timestamp": 1797931932919
+      },
+      {
+        "executionId": "790c1d30-015a-4825-a25f-11ba9c794859",
+        "chatSessionId": "sess_e916c8e9-558d-4562-a657-99a9dcb8ebcb",
+        "timestamp": 1797932133356
+      }
+    ],
+    "3.2 Implement `repository.mjs` with injected client: `get` (returns `{ticket, version}`), `put`, `replace` (`version = :prev` condition), `delete`, `list` (GSI1 `Query`, `Limit + 1`, `LastEvaluatedKey` continuation, versioned base64url Next_Token)": [
+      {
+        "executionId": "790c1d30-015a-4825-a25f-11ba9c794859",
+        "chatSessionId": "sess_e916c8e9-558d-4562-a657-99a9dcb8ebcb",
+        "timestamp": 1797931848058
+      },
+      {
+        "executionId": "790c1d30-015a-4825-a25f-11ba9c794859",
+        "chatSessionId": "sess_e916c8e9-558d-4562-a657-99a9dcb8ebcb",
+        "timestamp": 1797932144262
+      },
+      {
+        "executionId": "790c1d30-015a-4825-a25f-11ba9c794859",
+        "chatSessionId": "sess_e916c8e9-558d-4562-a657-99a9dcb8ebcb",
+        "timestamp": 1797932188219
+      }
+    ],
+    "3.3 Write property test `tests/backend/properties/next-token.property.test.js` for Property 1: Next_Token round trip (`gsi1skArb`, `numRuns >= 100`)": [
+      {
+        "executionId": "790c1d30-015a-4825-a25f-11ba9c794859",
+        "chatSessionId": "sess_e916c8e9-558d-4562-a657-99a9dcb8ebcb",
+        "timestamp": 1797931848060
+      },
+      {
+        "executionId": "790c1d30-015a-4825-a25f-11ba9c794859",
+        "chatSessionId": "sess_e916c8e9-558d-4562-a657-99a9dcb8ebcb",
+        "timestamp": 1797932198227
+      },
+      {
+        "executionId": "790c1d30-015a-4825-a25f-11ba9c794859",
+        "chatSessionId": "sess_e916c8e9-558d-4562-a657-99a9dcb8ebcb",
+        "timestamp": 1797932415099
+      }
+    ],
+    "3.4 Write property test `tests/backend/properties/page-walk.property.test.js` for Property 2: Page walk returns every ticket exactly once in order (`ticketSetArb`, `limit` 1-100, page cap 1-150, optional cursor deletion, `numRuns >= 100`)": [
+      {
+        "executionId": "790c1d30-015a-4825-a25f-11ba9c794859",
+        "chatSessionId": "sess_e916c8e9-558d-4562-a657-99a9dcb8ebcb",
+        "timestamp": 1797931848061
+      },
+      {
+        "executionId": "790c1d30-015a-4825-a25f-11ba9c794859",
+        "chatSessionId": "sess_e916c8e9-558d-4562-a657-99a9dcb8ebcb",
+        "timestamp": 1797932203236
+      },
+      {
+        "executionId": "790c1d30-015a-4825-a25f-11ba9c794859",
+        "chatSessionId": "sess_e916c8e9-558d-4562-a657-99a9dcb8ebcb",
+        "timestamp": 1797932416115
+      }
+    ],
+    "4.1 Write `tests/backend/handler.test.js` first with payload 2.0 event fixtures (every route and status 200/201/204/400/404/409/500, bad JSON, base64 body, `limit` bounds, malformed id, `sla`/`status` defaults only when the key is absent, explicit `null`/`''` `sla`/`status` → 400, `''` resolver stored as `null`, immutable and unknown fields ignored, 4×4 status transition table for `resolvedDate` (including Closed keeping the existing value), `PUT` with `{}` or only unknown fields → 400 with no DynamoDB call, merged-ticket validation, two sequential updates both applied with the later fields winning, no `version` and no `Access-Control-*` headers in responses)": [
+      {
+        "executionId": "790c1d30-015a-4825-a25f-11ba9c794859",
+        "chatSessionId": "sess_e916c8e9-558d-4562-a657-99a9dcb8ebcb",
+        "timestamp": 1797931848063
+      },
+      {
+        "executionId": "790c1d30-015a-4825-a25f-11ba9c794859",
+        "chatSessionId": "sess_e916c8e9-558d-4562-a657-99a9dcb8ebcb",
+        "timestamp": 1797932212217
+      },
+      {
+        "executionId": "790c1d30-015a-4825-a25f-11ba9c794859",
+        "chatSessionId": "sess_e916c8e9-558d-4562-a657-99a9dcb8ebcb",
+        "timestamp": 1797932418108
+      }
+    ],
+    "4.2 Implement `service.mjs` (ported Mock_API rules with injected `now`/`newId`, key-absent defaults for `sla`/`status`, `resolver` normalization, passes the read `version` to `repo.replace`) and `router.mjs` (`routeKey` dispatch, body/limit/id parsing, `HttpError` mapping, generic 500)": [
+      {
+        "executionId": "790c1d30-015a-4825-a25f-11ba9c794859",
+        "chatSessionId": "sess_e916c8e9-558d-4562-a657-99a9dcb8ebcb",
+        "timestamp": 1797931848065
+      },
+      {
+        "executionId": "790c1d30-015a-4825-a25f-11ba9c794859",
+        "chatSessionId": "sess_e916c8e9-558d-4562-a657-99a9dcb8ebcb",
+        "timestamp": 1797932426553
+      },
+      {
+        "executionId": "790c1d30-015a-4825-a25f-11ba9c794859",
+        "chatSessionId": "sess_e916c8e9-558d-4562-a657-99a9dcb8ebcb",
+        "timestamp": 1797932484047
+      }
+    ],
+    "4.3 Implement `index.mjs`: create the Document Client once from the runtime-included AWS SDK v3, read `TABLE_NAME`, call `route`": [
+      {
+        "executionId": "790c1d30-015a-4825-a25f-11ba9c794859",
+        "chatSessionId": "sess_e916c8e9-558d-4562-a657-99a9dcb8ebcb",
+        "timestamp": 1797931848067
+      },
+      {
+        "executionId": "790c1d30-015a-4825-a25f-11ba9c794859",
+        "chatSessionId": "sess_e916c8e9-558d-4562-a657-99a9dcb8ebcb",
+        "timestamp": 1797932489518
+      },
+      {
+        "executionId": "790c1d30-015a-4825-a25f-11ba9c794859",
+        "chatSessionId": "sess_e916c8e9-558d-4562-a657-99a9dcb8ebcb",
+        "timestamp": 1797932504648
+      }
+    ],
+    "4.4 Write `tests/backend/no-scan.test.js` (no `Scan` reference under `infra/lambdas`)": [
+      {
+        "executionId": "790c1d30-015a-4825-a25f-11ba9c794859",
+        "chatSessionId": "sess_e916c8e9-558d-4562-a657-99a9dcb8ebcb",
+        "timestamp": 1797931848069
+      },
+      {
+        "executionId": "790c1d30-015a-4825-a25f-11ba9c794859",
+        "chatSessionId": "sess_e916c8e9-558d-4562-a657-99a9dcb8ebcb",
+        "timestamp": 1797932215344
+      },
+      {
+        "executionId": "790c1d30-015a-4825-a25f-11ba9c794859",
+        "chatSessionId": "sess_e916c8e9-558d-4562-a657-99a9dcb8ebcb",
+        "timestamp": 1797932418505
+      }
+    ],
+    "5. Checkpoint: `npm test` passes (backend example and property tests plus existing `tests/validation.test.js`)": [
+      {
+        "executionId": "790c1d30-015a-4825-a25f-11ba9c794859",
+        "chatSessionId": "sess_e916c8e9-558d-4562-a657-99a9dcb8ebcb",
+        "timestamp": 1797931848070
+      },
+      {
+        "executionId": "790c1d30-015a-4825-a25f-11ba9c794859",
+        "chatSessionId": "sess_e916c8e9-558d-4562-a657-99a9dcb8ebcb",
+        "timestamp": 1797932507941
+      },
+      {
+        "executionId": "790c1d30-015a-4825-a25f-11ba9c794859",
+        "chatSessionId": "sess_e916c8e9-558d-4562-a657-99a9dcb8ebcb",
+        "timestamp": 1797932520664
+      }
+    ],
+    "6.1 Write `tests/backend/template.test.js` first (five route keys, `PayloadFormatVersion: '2.0'`, `AllowOrigins: !Ref AllowedOrigins`, `Code: lambdas/tickets/`, `DeletionPolicy: Retain`, no `dynamodb:Scan` or `dynamodb:*`)": [
+      {
+        "executionId": "790c1d30-015a-4825-a25f-11ba9c794859",
+        "chatSessionId": "sess_e916c8e9-558d-4562-a657-99a9dcb8ebcb",
+        "timestamp": 1797931848073
+      },
+      {
+        "executionId": "790c1d30-015a-4825-a25f-11ba9c794859",
+        "chatSessionId": "sess_e916c8e9-558d-4562-a657-99a9dcb8ebcb",
+        "timestamp": 1797932527602
+      },
+      {
+        "executionId": "790c1d30-015a-4825-a25f-11ba9c794859",
+        "chatSessionId": "sess_e916c8e9-558d-4562-a657-99a9dcb8ebcb",
+        "timestamp": 1797932588744
+      }
+    ],
+    "6.2 Write `infra/template.yaml`: parameters, `TicketTable` (on-demand, GSI1, PITR, Retain), log groups, least-privilege role, function (`nodejs24.x`, arm64, `Timeout: 8`, JSON logging), HTTP API with CORS, `AWS_PROXY` 2.0 integration (`TimeoutInMillis: 10000`), five routes, throttled stage with access logs, scoped invoke permission, outputs; validate with `aws cloudformation validate-template` (and `cfn-lint` if installed)": [
+      {
+        "executionId": "790c1d30-015a-4825-a25f-11ba9c794859",
+        "chatSessionId": "sess_e916c8e9-558d-4562-a657-99a9dcb8ebcb",
+        "timestamp": 1797931848074
+      },
+      {
+        "executionId": "790c1d30-015a-4825-a25f-11ba9c794859",
+        "chatSessionId": "sess_e916c8e9-558d-4562-a657-99a9dcb8ebcb",
+        "timestamp": 1797932598867
+      },
+      {
+        "executionId": "790c1d30-015a-4825-a25f-11ba9c794859",
+        "chatSessionId": "sess_e916c8e9-558d-4562-a657-99a9dcb8ebcb",
+        "timestamp": 1797932667812
+      }
+    ],
+    "7. Write root `README.md`: prerequisites, one-time S3 artifact bucket in ap-southeast-1, `aws cloudformation package` (output template outside the repo), `aws cloudformation deploy --capabilities CAPABILITY_IAM`, setting `js/config.js` from `ApiUrl`, serving the SPA on port 8080, updating allowed origins, teardown (table retained), and the smoke checklist": [
+      {
+        "executionId": "790c1d30-015a-4825-a25f-11ba9c794859",
+        "chatSessionId": "sess_e916c8e9-558d-4562-a657-99a9dcb8ebcb",
+        "timestamp": 1797931848076
+      },
+      {
+        "executionId": "790c1d30-015a-4825-a25f-11ba9c794859",
+        "chatSessionId": "sess_e916c8e9-558d-4562-a657-99a9dcb8ebcb",
+        "timestamp": 1797932676633
+      },
+      {
+        "executionId": "790c1d30-015a-4825-a25f-11ba9c794859",
+        "chatSessionId": "sess_e916c8e9-558d-4562-a657-99a9dcb8ebcb",
+        "timestamp": 1797932733732
+      }
+    ],
+    "8.1 Rewrite `tests/api.test.js` first with a stubbed `globalThis.fetch` (URL/method/headers/body per export, `nextToken` omitted or encoded, 201/200/204, 400 keeps `errors[]`, 404/409 keep `status`, network failure → status 0)": [
+      {
+        "executionId": "790c1d30-015a-4825-a25f-11ba9c794859",
+        "chatSessionId": "sess_e916c8e9-558d-4562-a657-99a9dcb8ebcb",
+        "timestamp": 1797931848078
+      },
+      {
+        "executionId": "790c1d30-015a-4825-a25f-11ba9c794859",
+        "chatSessionId": "sess_e916c8e9-558d-4562-a657-99a9dcb8ebcb",
+        "timestamp": 1797931937462
+      },
+      {
+        "executionId": "790c1d30-015a-4825-a25f-11ba9c794859",
+        "chatSessionId": "sess_e916c8e9-558d-4562-a657-99a9dcb8ebcb",
+        "timestamp": 1797932133953
+      }
+    ],
+    "8.2 Add `js/config.js`, rewrite `js/api.js` with the same exports and `ApiError`, delete `js/seed.js` and `tests/seed.test.js`, update the `package.json` description": [
+      {
+        "executionId": "790c1d30-015a-4825-a25f-11ba9c794859",
+        "chatSessionId": "sess_e916c8e9-558d-4562-a657-99a9dcb8ebcb",
+        "timestamp": 1797931848079
+      },
+      {
+        "executionId": "790c1d30-015a-4825-a25f-11ba9c794859",
+        "chatSessionId": "sess_e916c8e9-558d-4562-a657-99a9dcb8ebcb",
+        "timestamp": 1797932148922
+      },
+      {
+        "executionId": "790c1d30-015a-4825-a25f-11ba9c794859",
+        "chatSessionId": "sess_e916c8e9-558d-4562-a657-99a9dcb8ebcb",
+        "timestamp": 1797932187246
+      }
+    ],
+    "9. Checkpoint: `npm test` passes": [
+      {
+        "executionId": "790c1d30-015a-4825-a25f-11ba9c794859",
+        "chatSessionId": "sess_e916c8e9-558d-4562-a657-99a9dcb8ebcb",
+        "timestamp": 1797931848080
+      },
+      {
+        "executionId": "790c1d30-015a-4825-a25f-11ba9c794859",
+        "chatSessionId": "sess_e916c8e9-558d-4562-a657-99a9dcb8ebcb",
+        "timestamp": 1797932677814
+      },
+      {
+        "executionId": "790c1d30-015a-4825-a25f-11ba9c794859",
+        "chatSessionId": "sess_e916c8e9-558d-4562-a657-99a9dcb8ebcb",
+        "timestamp": 1797932734341
+      }
+    ],
+    "10. Deploy the Ticket_Stack to ap-southeast-1 and set `js/config.js` (ask the user for approval and the artifact bucket name before running `deploy`)": [
+      {
+        "executionId": "790c1d30-015a-4825-a25f-11ba9c794859",
+        "chatSessionId": "sess_e916c8e9-558d-4562-a657-99a9dcb8ebcb",
+        "timestamp": 1797931848082
+      }
+    ],
+    "8. Front-end `fetch` client": [
+      {
+        "executionId": "790c1d30-015a-4825-a25f-11ba9c794859",
+        "chatSessionId": "sess_e916c8e9-558d-4562-a657-99a9dcb8ebcb",
+        "timestamp": 1797932187247
+      }
+    ],
+    "2. ULID and validation": [
+      {
+        "executionId": "790c1d30-015a-4825-a25f-11ba9c794859",
+        "chatSessionId": "sess_e916c8e9-558d-4562-a657-99a9dcb8ebcb",
+        "timestamp": 1797932414418
+      }
+    ],
+    "3. Repository": [
+      {
+        "executionId": "790c1d30-015a-4825-a25f-11ba9c794859",
+        "chatSessionId": "sess_e916c8e9-558d-4562-a657-99a9dcb8ebcb",
+        "timestamp": 1797932416118
+      }
+    ],
+    "4. Service, router and handler": [
+      {
+        "executionId": "790c1d30-015a-4825-a25f-11ba9c794859",
+        "chatSessionId": "sess_e916c8e9-558d-4562-a657-99a9dcb8ebcb",
+        "timestamp": 1797932504651
+      }
+    ],
+    "6. CloudFormation template": [
+      {
+        "executionId": "790c1d30-015a-4825-a25f-11ba9c794859",
+        "chatSessionId": "sess_e916c8e9-558d-4562-a657-99a9dcb8ebcb",
+        "timestamp": 1797932667814
+      }
+    ]
+  }
+}

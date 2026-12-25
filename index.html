@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Helpdesk Tickets</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="app-header">
+    <h1>Helpdesk Tickets</h1>
+    <button type="button" id="create-btn" class="btn btn-primary">New ticket</button>
+  </header>
+
+  <main>
+    <div id="loading" class="loading" role="status" aria-live="polite" hidden>Loading…</div>
+
+    <table id="ticket-table" class="ticket-table">
+      <thead>
+        <tr>
+          <th scope="col">ID</th>
+          <th scope="col">Title</th>
+          <th scope="col">Category</th>
+          <th scope="col">SLA</th>
+          <th scope="col">Status</th>
+          <th scope="col">Resolver</th>
+          <th scope="col">Last updated</th>
+        </tr>
+      </thead>
+      <tbody id="ticket-body"></tbody>
+    </table>
+    <p id="empty-state" class="empty-state" hidden>No tickets found.</p>
+
+    <nav class="pagination" aria-label="Ticket pages">
+      <button type="button" id="prev-btn" class="btn" disabled>Previous</button>
+      <button type="button" id="next-btn" class="btn" disabled>Next</button>
+    </nav>
+  </main>
+
+  <!-- Mount point for create, view, edit and delete-confirm modals (rendered by js/ui.js) -->
+  <div id="modal-root"></div>
+
+  <!-- Non-blocking toast messages -->
+  <div id="toast-root" class="toast-root" role="status" aria-live="polite"></div>
+
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>

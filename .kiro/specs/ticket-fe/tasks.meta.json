@@ -1,0 +1,410 @@
+{
+  "pbtResults": {},
+  "executionHistory": {
+    "1. Scaffold `index.html`, `css/styles.css`, `package.json` (`\"type\": \"module\"`) and `js/constants.js`": [
+      {
+        "executionId": "86019778-8111-4a4b-8a7e-f714729c17fd",
+        "chatSessionId": "sess_13e0917f-1db5-4352-b3af-27ce569e5d07",
+        "timestamp": 1797922610829
+      },
+      {
+        "executionId": "86019778-8111-4a4b-8a7e-f714729c17fd",
+        "chatSessionId": "sess_13e0917f-1db5-4352-b3af-27ce569e5d07",
+        "timestamp": 1797922622515
+      },
+      {
+        "executionId": "86019778-8111-4a4b-8a7e-f714729c17fd",
+        "chatSessionId": "sess_13e0917f-1db5-4352-b3af-27ce569e5d07",
+        "timestamp": 1797922660712
+      },
+      {
+        "executionId": "a03f4d92-c708-4822-ad68-99f815d885e3",
+        "chatSessionId": "sess_0117b293-1222-4403-bd40-d9bd3d0a42de",
+        "timestamp": 1797924912511
+      },
+      {
+        "executionId": "a03f4d92-c708-4822-ad68-99f815d885e3",
+        "chatSessionId": "sess_0117b293-1222-4403-bd40-d9bd3d0a42de",
+        "timestamp": 1797924916562
+      },
+      {
+        "executionId": "a03f4d92-c708-4822-ad68-99f815d885e3",
+        "chatSessionId": "sess_0117b293-1222-4403-bd40-d9bd3d0a42de",
+        "timestamp": 1797924944823
+      }
+    ],
+    "2.1 Write `tests/validation.test.js` first (length boundaries, missing fields, Resolved without resolver, unrestricted status transitions)": [
+      {
+        "executionId": "86019778-8111-4a4b-8a7e-f714729c17fd",
+        "chatSessionId": "sess_13e0917f-1db5-4352-b3af-27ce569e5d07",
+        "timestamp": 1797922610831
+      },
+      {
+        "executionId": "86019778-8111-4a4b-8a7e-f714729c17fd",
+        "chatSessionId": "sess_13e0917f-1db5-4352-b3af-27ce569e5d07",
+        "timestamp": 1797922664361
+      },
+      {
+        "executionId": "86019778-8111-4a4b-8a7e-f714729c17fd",
+        "chatSessionId": "sess_13e0917f-1db5-4352-b3af-27ce569e5d07",
+        "timestamp": 1797922748264
+      },
+      {
+        "executionId": "a03f4d92-c708-4822-ad68-99f815d885e3",
+        "chatSessionId": "sess_0117b293-1222-4403-bd40-d9bd3d0a42de",
+        "timestamp": 1797924912513
+      },
+      {
+        "executionId": "a03f4d92-c708-4822-ad68-99f815d885e3",
+        "chatSessionId": "sess_0117b293-1222-4403-bd40-d9bd3d0a42de",
+        "timestamp": 1797924949068
+      },
+      {
+        "executionId": "a03f4d92-c708-4822-ad68-99f815d885e3",
+        "chatSessionId": "sess_0117b293-1222-4403-bd40-d9bd3d0a42de",
+        "timestamp": 1797925042594
+      }
+    ],
+    "2.2 Implement `validateTicket` in `js/validation.js` without status-transition restrictions": [
+      {
+        "executionId": "86019778-8111-4a4b-8a7e-f714729c17fd",
+        "chatSessionId": "sess_13e0917f-1db5-4352-b3af-27ce569e5d07",
+        "timestamp": 1797922610832
+      },
+      {
+        "executionId": "86019778-8111-4a4b-8a7e-f714729c17fd",
+        "chatSessionId": "sess_13e0917f-1db5-4352-b3af-27ce569e5d07",
+        "timestamp": 1797922755176
+      },
+      {
+        "executionId": "86019778-8111-4a4b-8a7e-f714729c17fd",
+        "chatSessionId": "sess_13e0917f-1db5-4352-b3af-27ce569e5d07",
+        "timestamp": 1797922874981
+      },
+      {
+        "executionId": "a03f4d92-c708-4822-ad68-99f815d885e3",
+        "chatSessionId": "sess_0117b293-1222-4403-bd40-d9bd3d0a42de",
+        "timestamp": 1797924912514
+      },
+      {
+        "executionId": "a03f4d92-c708-4822-ad68-99f815d885e3",
+        "chatSessionId": "sess_0117b293-1222-4403-bd40-d9bd3d0a42de",
+        "timestamp": 1797925047912
+      },
+      {
+        "executionId": "a03f4d92-c708-4822-ad68-99f815d885e3",
+        "chatSessionId": "sess_0117b293-1222-4403-bd40-d9bd3d0a42de",
+        "timestamp": 1797925090857
+      }
+    ],
+    "3.1 Write `tests/api.test.js` first (ids, created/lastUpdated timestamps, status transitions, resolvedDate set/clear, hard delete, pages, deterministic ordering, stable reload after deletion, null token, 400/404)": [
+      {
+        "executionId": "86019778-8111-4a4b-8a7e-f714729c17fd",
+        "chatSessionId": "sess_13e0917f-1db5-4352-b3af-27ce569e5d07",
+        "timestamp": 1797922610834
+      },
+      {
+        "executionId": "86019778-8111-4a4b-8a7e-f714729c17fd",
+        "chatSessionId": "sess_13e0917f-1db5-4352-b3af-27ce569e5d07",
+        "timestamp": 1797922665423
+      },
+      {
+        "executionId": "86019778-8111-4a4b-8a7e-f714729c17fd",
+        "chatSessionId": "sess_13e0917f-1db5-4352-b3af-27ce569e5d07",
+        "timestamp": 1797922750964
+      },
+      {
+        "executionId": "a03f4d92-c708-4822-ad68-99f815d885e3",
+        "chatSessionId": "sess_0117b293-1222-4403-bd40-d9bd3d0a42de",
+        "timestamp": 1797924912515
+      },
+      {
+        "executionId": "a03f4d92-c708-4822-ad68-99f815d885e3",
+        "chatSessionId": "sess_0117b293-1222-4403-bd40-d9bd3d0a42de",
+        "timestamp": 1797924952974
+      },
+      {
+        "executionId": "a03f4d92-c708-4822-ad68-99f815d885e3",
+        "chatSessionId": "sess_0117b293-1222-4403-bd40-d9bd3d0a42de",
+        "timestamp": 1797925043279
+      }
+    ],
+    "3.2 Implement CRUD, Ticket_Id sequence, Timestamps, unrestricted Status transitions, `resolvedDate` rules, hard delete, and 400/404 in `js/api.js`": [
+      {
+        "executionId": "86019778-8111-4a4b-8a7e-f714729c17fd",
+        "chatSessionId": "sess_13e0917f-1db5-4352-b3af-27ce569e5d07",
+        "timestamp": 1797922610835
+      },
+      {
+        "executionId": "86019778-8111-4a4b-8a7e-f714729c17fd",
+        "chatSessionId": "sess_13e0917f-1db5-4352-b3af-27ce569e5d07",
+        "timestamp": 1797922756298
+      },
+      {
+        "executionId": "86019778-8111-4a4b-8a7e-f714729c17fd",
+        "chatSessionId": "sess_13e0917f-1db5-4352-b3af-27ce569e5d07",
+        "timestamp": 1797922877785
+      },
+      {
+        "executionId": "a03f4d92-c708-4822-ad68-99f815d885e3",
+        "chatSessionId": "sess_0117b293-1222-4403-bd40-d9bd3d0a42de",
+        "timestamp": 1797924912516
+      },
+      {
+        "executionId": "a03f4d92-c708-4822-ad68-99f815d885e3",
+        "chatSessionId": "sess_0117b293-1222-4403-bd40-d9bd3d0a42de",
+        "timestamp": 1797925052312
+      },
+      {
+        "executionId": "a03f4d92-c708-4822-ad68-99f815d885e3",
+        "chatSessionId": "sess_0117b293-1222-4403-bd40-d9bd3d0a42de",
+        "timestamp": 1797925091386
+      }
+    ],
+    "3.3 Implement stable `createdDate`/`id` keyset cursor pagination with seed data and fake latency; deleting a ticket must not shift existing cursor positions": [
+      {
+        "executionId": "86019778-8111-4a4b-8a7e-f714729c17fd",
+        "chatSessionId": "sess_13e0917f-1db5-4352-b3af-27ce569e5d07",
+        "timestamp": 1797922610836
+      },
+      {
+        "executionId": "86019778-8111-4a4b-8a7e-f714729c17fd",
+        "chatSessionId": "sess_13e0917f-1db5-4352-b3af-27ce569e5d07",
+        "timestamp": 1797922880910
+      },
+      {
+        "executionId": "86019778-8111-4a4b-8a7e-f714729c17fd",
+        "chatSessionId": "sess_13e0917f-1db5-4352-b3af-27ce569e5d07",
+        "timestamp": 1797923001215
+      },
+      {
+        "executionId": "a03f4d92-c708-4822-ad68-99f815d885e3",
+        "chatSessionId": "sess_0117b293-1222-4403-bd40-d9bd3d0a42de",
+        "timestamp": 1797924912517
+      },
+      {
+        "executionId": "a03f4d92-c708-4822-ad68-99f815d885e3",
+        "chatSessionId": "sess_0117b293-1222-4403-bd40-d9bd3d0a42de",
+        "timestamp": 1797925096332
+      },
+      {
+        "executionId": "a03f4d92-c708-4822-ad68-99f815d885e3",
+        "chatSessionId": "sess_0117b293-1222-4403-bd40-d9bd3d0a42de",
+        "timestamp": 1797925157416
+      }
+    ],
+    "4. Checkpoint: `node --test tests/` passes": [
+      {
+        "executionId": "86019778-8111-4a4b-8a7e-f714729c17fd",
+        "chatSessionId": "sess_13e0917f-1db5-4352-b3af-27ce569e5d07",
+        "timestamp": 1797922610838
+      },
+      {
+        "executionId": "86019778-8111-4a4b-8a7e-f714729c17fd",
+        "chatSessionId": "sess_13e0917f-1db5-4352-b3af-27ce569e5d07",
+        "timestamp": 1797923006226
+      },
+      {
+        "executionId": "86019778-8111-4a4b-8a7e-f714729c17fd",
+        "chatSessionId": "sess_13e0917f-1db5-4352-b3af-27ce569e5d07",
+        "timestamp": 1797923084398
+      },
+      {
+        "executionId": "a03f4d92-c708-4822-ad68-99f815d885e3",
+        "chatSessionId": "sess_0117b293-1222-4403-bd40-d9bd3d0a42de",
+        "timestamp": 1797924912519
+      },
+      {
+        "executionId": "a03f4d92-c708-4822-ad68-99f815d885e3",
+        "chatSessionId": "sess_0117b293-1222-4403-bd40-d9bd3d0a42de",
+        "timestamp": 1797925160878
+      },
+      {
+        "executionId": "a03f4d92-c708-4822-ad68-99f815d885e3",
+        "chatSessionId": "sess_0117b293-1222-4403-bd40-d9bd3d0a42de",
+        "timestamp": 1797925173884
+      }
+    ],
+    "5.1 Render ticket table, empty state and Next/Previous controls": [
+      {
+        "executionId": "86019778-8111-4a4b-8a7e-f714729c17fd",
+        "chatSessionId": "sess_13e0917f-1db5-4352-b3af-27ce569e5d07",
+        "timestamp": 1797922610840
+      },
+      {
+        "executionId": "86019778-8111-4a4b-8a7e-f714729c17fd",
+        "chatSessionId": "sess_13e0917f-1db5-4352-b3af-27ce569e5d07",
+        "timestamp": 1797923088971
+      },
+      {
+        "executionId": "86019778-8111-4a4b-8a7e-f714729c17fd",
+        "chatSessionId": "sess_13e0917f-1db5-4352-b3af-27ce569e5d07",
+        "timestamp": 1797923206500
+      },
+      {
+        "executionId": "a03f4d92-c708-4822-ad68-99f815d885e3",
+        "chatSessionId": "sess_0117b293-1222-4403-bd40-d9bd3d0a42de",
+        "timestamp": 1797924912520
+      },
+      {
+        "executionId": "a03f4d92-c708-4822-ad68-99f815d885e3",
+        "chatSessionId": "sess_0117b293-1222-4403-bd40-d9bd3d0a42de",
+        "timestamp": 1797925178206
+      },
+      {
+        "executionId": "a03f4d92-c708-4822-ad68-99f815d885e3",
+        "chatSessionId": "sess_0117b293-1222-4403-bd40-d9bd3d0a42de",
+        "timestamp": 1797925208095
+      }
+    ],
+    "5.2 Build create/edit modal with defaults, all Status choices, read-only fields and inline errors": [
+      {
+        "executionId": "86019778-8111-4a4b-8a7e-f714729c17fd",
+        "chatSessionId": "sess_13e0917f-1db5-4352-b3af-27ce569e5d07",
+        "timestamp": 1797922610842
+      },
+      {
+        "executionId": "86019778-8111-4a4b-8a7e-f714729c17fd",
+        "chatSessionId": "sess_13e0917f-1db5-4352-b3af-27ce569e5d07",
+        "timestamp": 1797923217848
+      },
+      {
+        "executionId": "86019778-8111-4a4b-8a7e-f714729c17fd",
+        "chatSessionId": "sess_13e0917f-1db5-4352-b3af-27ce569e5d07",
+        "timestamp": 1797923404219
+      },
+      {
+        "executionId": "a03f4d92-c708-4822-ad68-99f815d885e3",
+        "chatSessionId": "sess_0117b293-1222-4403-bd40-d9bd3d0a42de",
+        "timestamp": 1797924912521
+      },
+      {
+        "executionId": "a03f4d92-c708-4822-ad68-99f815d885e3",
+        "chatSessionId": "sess_0117b293-1222-4403-bd40-d9bd3d0a42de",
+        "timestamp": 1797925215439
+      },
+      {
+        "executionId": "a03f4d92-c708-4822-ad68-99f815d885e3",
+        "chatSessionId": "sess_0117b293-1222-4403-bd40-d9bd3d0a42de",
+        "timestamp": 1797925454894
+      }
+    ],
+    "5.3 Build view modal, delete confirmation, toast and loading indicator": [
+      {
+        "executionId": "86019778-8111-4a4b-8a7e-f714729c17fd",
+        "chatSessionId": "sess_13e0917f-1db5-4352-b3af-27ce569e5d07",
+        "timestamp": 1797922610848
+      },
+      {
+        "executionId": "86019778-8111-4a4b-8a7e-f714729c17fd",
+        "chatSessionId": "sess_13e0917f-1db5-4352-b3af-27ce569e5d07",
+        "timestamp": 1797923217905
+      },
+      {
+        "executionId": "86019778-8111-4a4b-8a7e-f714729c17fd",
+        "chatSessionId": "sess_13e0917f-1db5-4352-b3af-27ce569e5d07",
+        "timestamp": 1797923408415
+      },
+      {
+        "executionId": "a03f4d92-c708-4822-ad68-99f815d885e3",
+        "chatSessionId": "sess_0117b293-1222-4403-bd40-d9bd3d0a42de",
+        "timestamp": 1797924912522
+      },
+      {
+        "executionId": "a03f4d92-c708-4822-ad68-99f815d885e3",
+        "chatSessionId": "sess_0117b293-1222-4403-bd40-d9bd3d0a42de",
+        "timestamp": 1797925219280
+      },
+      {
+        "executionId": "a03f4d92-c708-4822-ad68-99f815d885e3",
+        "chatSessionId": "sess_0117b293-1222-4403-bd40-d9bd3d0a42de",
+        "timestamp": 1797925456542
+      }
+    ],
+    "6. Wire `js/app.js`: token stack, first-page reload after create, current-page reload with its original cursor after edit/delete, modal close, and disabled buttons while pending": [
+      {
+        "executionId": "86019778-8111-4a4b-8a7e-f714729c17fd",
+        "chatSessionId": "sess_13e0917f-1db5-4352-b3af-27ce569e5d07",
+        "timestamp": 1797922610850
+      },
+      {
+        "executionId": "86019778-8111-4a4b-8a7e-f714729c17fd",
+        "chatSessionId": "sess_13e0917f-1db5-4352-b3af-27ce569e5d07",
+        "timestamp": 1797923416070
+      },
+      {
+        "executionId": "86019778-8111-4a4b-8a7e-f714729c17fd",
+        "chatSessionId": "sess_13e0917f-1db5-4352-b3af-27ce569e5d07",
+        "timestamp": 1797923744281
+      },
+      {
+        "executionId": "a03f4d92-c708-4822-ad68-99f815d885e3",
+        "chatSessionId": "sess_0117b293-1222-4403-bd40-d9bd3d0a42de",
+        "timestamp": 1797924912522
+      },
+      {
+        "executionId": "a03f4d92-c708-4822-ad68-99f815d885e3",
+        "chatSessionId": "sess_0117b293-1222-4403-bd40-d9bd3d0a42de",
+        "timestamp": 1797925463192
+      },
+      {
+        "executionId": "a03f4d92-c708-4822-ad68-99f815d885e3",
+        "chatSessionId": "sess_0117b293-1222-4403-bd40-d9bd3d0a42de",
+        "timestamp": 1797925595718
+      }
+    ],
+    "2. Validation module": [
+      {
+        "executionId": "86019778-8111-4a4b-8a7e-f714729c17fd",
+        "chatSessionId": "sess_13e0917f-1db5-4352-b3af-27ce569e5d07",
+        "timestamp": 1797922874983
+      },
+      {
+        "executionId": "a03f4d92-c708-4822-ad68-99f815d885e3",
+        "chatSessionId": "sess_0117b293-1222-4403-bd40-d9bd3d0a42de",
+        "timestamp": 1797925090861
+      }
+    ],
+    "3. Mock_API module": [
+      {
+        "executionId": "86019778-8111-4a4b-8a7e-f714729c17fd",
+        "chatSessionId": "sess_13e0917f-1db5-4352-b3af-27ce569e5d07",
+        "timestamp": 1797923001217
+      },
+      {
+        "executionId": "a03f4d92-c708-4822-ad68-99f815d885e3",
+        "chatSessionId": "sess_0117b293-1222-4403-bd40-d9bd3d0a42de",
+        "timestamp": 1797925157418
+      }
+    ],
+    "5. UI module `js/ui.js`": [
+      {
+        "executionId": "86019778-8111-4a4b-8a7e-f714729c17fd",
+        "chatSessionId": "sess_13e0917f-1db5-4352-b3af-27ce569e5d07",
+        "timestamp": 1797923408421
+      },
+      {
+        "executionId": "a03f4d92-c708-4822-ad68-99f815d885e3",
+        "chatSessionId": "sess_0117b293-1222-4403-bd40-d9bd3d0a42de",
+        "timestamp": 1797925456545
+      }
+    ],
+    "7. Run the manual browser smoke checklist (one check per acceptance criterion, including delete then reload on page 2)": [
+      {
+        "executionId": "86019778-8111-4a4b-8a7e-f714729c17fd",
+        "chatSessionId": "sess_13e0917f-1db5-4352-b3af-27ce569e5d07",
+        "timestamp": 1797923752347
+      },
+      {
+        "executionId": "86019778-8111-4a4b-8a7e-f714729c17fd",
+        "chatSessionId": "sess_13e0917f-1db5-4352-b3af-27ce569e5d07",
+        "timestamp": 1797923758777
+      },
+      {
+        "executionId": "86019778-8111-4a4b-8a7e-f714729c17fd",
+        "chatSessionId": "sess_13e0917f-1db5-4352-b3af-27ce569e5d07",
+        "timestamp": 1797924232571
+      }
+    ]
+  }
+}

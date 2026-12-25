@@ -1,0 +1,15 @@
+{
+  "version": "v1",
+  "hooks": [
+    {
+      "name": "Propose split for files over 500 lines",
+      "description": "After a save, run wc -l on the file. If it has more than 500 lines, propose a split.",
+      "trigger": "PostFileSave",
+      "matcher": "(^|/)(js|tests|infra)/.*\\.(js|mjs|ts|py|yaml)$",
+      "action": {
+        "type": "agent",
+        "prompt": "A file was just saved. Run `wc -l` on that file. If it has more than 500 lines, do NOT edit it. Propose a split instead: list the new file names, what each one owns, and which functions or sections move where. Then wait for my approval. If it has 500 lines or fewer, do nothing and say nothing."
+      }
+    }
+  ]
+}
